@@ -1,0 +1,10 @@
+{
+  "music.track1": {
+    "sounds": [
+      {
+        "name": "friendlymine:music/track1",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "FriendlyCost: звуки и модели",
+    "min_format": [97, 1],
+    "max_format": [97, 1]
+  }
+}
